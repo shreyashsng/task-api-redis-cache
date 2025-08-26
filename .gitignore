@@ -1,0 +1,20 @@
+
+node_modules/
+# Keep environment variables out of version control
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+
+# Prisma generated files
+generated/
+
+# Prisma migration files (optional, keep if you want to version migrations)
+prisma/migrations/
+
+# SQLite database files (if any)
+*.sqlite
